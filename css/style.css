@@ -1,0 +1,260 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Abril+Fatface&family=DM+Serif+Display:ital@0;1&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+body {
+  font-family: poppins;
+  font: size 16px;
+  line-height: 24px;
+  color: #333;
+}
+
+.ancho {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.centrar {
+  text-align: center;
+}
+.margen{
+  border: 1px #e1306c  solid;
+}
+.fondo_azb {
+  background-color: #d5eff0;
+}
+.arriba {
+  display: flex;
+  justify-content: space-between; /* Los coloca a los extremos */
+  align-items: center; /* Centra verticalmente */
+  padding: 10px 0px;
+}
+
+.datos-alm {
+  font-weight: bold;
+}
+span {
+  color: #067175;
+}
+.nav {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.nav a {
+  background-color: #ffffff;
+  margin: 5px;
+  padding: 12px;
+  color: #067175;
+  font-weight: bolder;
+  transition: 0.5s;
+  width: 10%;
+}
+.nav a:hover {
+  background-color: #067175;
+  color: #ffffff;
+}
+.nav a.activo {
+  background-color: #067175;
+  color: #ffffff;
+}
+
+.img_relax {
+  background-image: url(../img/foto_slide.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  font-family: "DM Serif Display";
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tex_relax h1 {
+  margin-top: 100px;
+  font-size: 90px;
+  letter-spacing: 3px;
+  font-weight: 400;
+}
+
+.tex_relax p {
+  margin-top: 40px;
+  font-size: 30px;
+  font-style: italic;
+}
+.btn2_verde {
+  background-color: #067175;
+  margin-top: 45px;
+  padding: 10px 35px;
+  color: white;
+  font-weight: bolder;
+  transition: 0.5s;
+  font-family: "poppins";
+  font-size: 12px;
+  display: inline-block;
+}
+.btn2_verde:hover {
+  background-color: #ffffff;
+  color: #067175;
+}
+
+.tex h2 {
+  font-family: "DM Serif Display";
+  font-size: 50px;
+  line-height: 30px;
+  color: #067175;
+  letter-spacing: 1px;
+}
+.tex p {
+  font-weight: 200;
+}
+
+.tex {
+  padding: 60px;
+}
+.cajas {
+  display: flex;
+  gap: 40px;
+}
+
+.cja {
+  flex: 1;
+}
+img {
+  width: 100%;
+}
+
+.cja h3 {
+  font-family: "DM Serif Display";
+  font-weight: 500;
+  font-size: 30px;
+  color: #067175;
+}
+
+.cja p {
+  font-weight: 200;
+  font-size: 15px;
+}
+.abajo {
+  display: flex;
+  align-items: center; /* Centra verticalmente */
+  padding: 20px 0px;
+  justify-content: space-between;
+}
+.fondo_azfu {
+  background-color: #067175;
+}
+.logo {
+  width: 150px;
+}
+.frase {
+  font-size: 50px;
+  line-height: 40px;
+  color: #ffffff;
+  font-family: "DM Serif Display";
+}
+.btn_ins {
+  padding: 12px 20px;
+  background-color: #ffffff;
+}
+
+.btn_ins a {
+  color: #067175;
+  transition: 0.8s;
+}
+
+.btn_ins a:hover {
+  color: #e1306c;
+}
+
+.titu p{
+    font-family: "DM Serif Display";
+    font-size: 60px;
+    padding: 60px;
+    color: #ffffff;
+    line-height: 60px;
+}
+
+.serv{
+  padding: 120px;
+}
+.serv h4{
+  color: #067175;
+  font-size: 30px;
+  font-weight: 400;
+}
+.serv p{
+  font-size: 19px;
+  font-weight: 200;
+}
+
+.serv h2{
+      font-family: "DM Serif Display";
+    font-size: 60px;
+    padding: 60px;
+    color: #067175;
+    line-height: 60px;
+}
+.form-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.form {
+  background-color: #005b52; /* Verde oscuro */
+  padding: 60px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.form-part {
+  display: flex;
+  gap: 40px;
+}
+
+input,
+select {
+  flex: 1;
+  padding: 15px 15px;
+  border: none;
+  border-radius: 4px;
+  background-color: #06796e;
+  color: white;
+  font-size: 15px;
+}
+
+input::placeholder {
+  color: white;
+}
+
+select {
+  color: white;
+}
+
+button {
+  background-color: #00a093;
+  border: none;
+  padding: 18px;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #00c4b5;
+}
